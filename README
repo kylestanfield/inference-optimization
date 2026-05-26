@@ -1,0 +1,12 @@
+# Goal #
+
+The goal of this project is to serve the Gemma4 E4B, profile its performance, find a bottleneck, and then measurably improve it.
+
+# Hardware #
+
+Initial prototyping will be done on a 10-core Apple M5 chip (Macbook Air). Then I will switch to usinga TPU.
+
+# Current Status #
+
+Day 1 (05/25/2026): Repo created!
+
